@@ -13,7 +13,6 @@
 ### Was unser Ziel ist
 
 - Ziel der Bürgerstiftung ist es, ein lebenswertes Gemeinwesen, insbesondere aber auch das Zusammengehörigkeitsgefühl von Menschen aller Altersstufen, aller Nationalitäten und jeder Herkunft, sichern zu helfen und zu fördern.
-
 - Die Bürgerstiftung unterstützt Projekte öffentlicher Einrichtungen, Organisationen, Vereinen und sonstiger Initiativen. Sie befasst sich satzungsgemäß vor allem mit der Förderung in den Tätigkeitsfeldern Bildung, Erziehung und Sport, Kunst, Kultur und Denkmalschutz, öffentliches Wohlfahrts- und Gesundheitswesen, Jugend- und Altenhilfe, Umwelt- und Landschaftsschutz, der Verständigung zwischen Menschen unterschiedlicher Nationen und Kulturen.
 
 ### Was wir fördern

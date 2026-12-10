@@ -14,3 +14,20 @@ Ein Projekt kann z. B. gefördert werden, wenn es ...
 - Minderheiten und benachteiligte Gruppen einbezieht,
 - ganz oder überwiegend mit ehrenamtlichen Mitarbeitern arbeitet,
 - Hilfe zur Selbsthilfe gibt.
+
+## Finanzierungskonzept
+
+Folgende Anschaffungen sind geplant:
+
+| Beschreibung                                  |        Wert |
+| ---------------------------------------------- | -----------: |
+| [Nix Mini 2 Farbsensor][1] (Farbmessung Filament/Druckteile) | 105,91 € |
+| [Datacolor SpyderX Pro][2] (Monitorkalibrierung) | 219,00 € |
+
+Ein Vergleich der geprüften Farbmessgeräte findet sich in [Farbmessgerät Vergleich.md](Farbmessgerät%20Vergleich.md).
+
+<!-- Farbsensor Objektmessung -->
+[1]: https://www.dtf-drucken.de/nix-mini2-farbsensor.html
+[1]: https://www.amazon.de/Nix-Mini-2-Farbsensor/dp/B084Z62KX3
+<!-- Monitorkalibrierung -->
+[2]: https://geizhals.de/datacolor-spyderx-pro-a1987052.html

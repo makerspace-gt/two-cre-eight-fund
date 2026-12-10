@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository purpose
 
-This is not a software project — it's the working repository for a single funding application ("Förderantrag") by Makerspace Gütersloh e.V. to the Bürgerstiftung Gütersloh, for a project called "two-cre-eight" (a Bambu Lab H2D and Prusa CORE One acquisition). There is no code to build, lint, or test; the deliverable is the filled-out application in [Bürgerstiftung/Förderantrag.md](Bürgerstiftung/Förderantrag.md).
+This is not a software project — it's the working repository for a single funding application ("Förderantrag") by Makerspace Gütersloh e.V. to the Bürgerstiftung Gütersloh, for a project called "two-cre-eight" (a Bambu Lab H2D and Bambu Lab H3C acquisition). There is no code to build, lint, or test; the deliverable is the filled-out application in [Bürgerstiftung/Förderantrag.md](Bürgerstiftung/Förderantrag.md).
 
 ## Layout
 

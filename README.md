@@ -1,6 +1,6 @@
 # two-cre-eight
 
-Mit diesem Projekt wollen wir Fördermittel für zwei 3D-Drucker inkl. Zubehör beantragen. Der Name wird „to create“ ausgesprochen und spielt mit den Zahlen 2 und 8, die für den Bambu Lab H2D und den Prusa Core One+ mit 8 Tool INDX stehen.
+Mit diesem Projekt wollen wir Fördermittel für zwei 3D-Drucker inkl. Zubehör beantragen. Der Name wird „to create“ ausgesprochen und spielt mit den Zahlen 2 und 8, die für den Bambu Lab H2D und die acht Filamentwege des Bambu Lab H3C stehen.
 
 ## Förderformular
 
@@ -54,25 +54,25 @@ two-cre-eight
 ### 11. Bitte machen Sie nähere Angaben zum Projekt
 
 #### a. Ziel
-Die bisherigen 3D-Drucker im Makerspace entsprechen nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch den Bambu Lab H2D und den Prusa CORE One L+ INDX ersetzt werden, um zuverlässigen Mehrfarb- und Multimaterialdruck sowie die Verarbeitung technischer Materialien zu ermöglichen.
+Die bisherigen 3D-Drucker im Makerspace entsprechen nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch den Bambu Lab H2D und den Bambu Lab H3C ersetzt werden, um zuverlässigen Mehrfarb- und Multimaterialdruck sowie die Verarbeitung technischer Materialien zu ermöglichen.
 
 #### b. Zielgruppe
 Die Drucker stehen wie die gesamte übrige Ausstattung allen Mitgliedern und Gästen zur freien Nutzung zur Verfügung. Voraussichtlich am stärksten genutzt werden sie von unseren Mitgliedern, im monatlichen Repair Café, im Kreativraum der Walter Blüchert Stiftung sowie beim geplanten Bau von Ant-Weight-Battle-Bots. Auch Gäste der Stadtbibliothek Gütersloh profitieren indirekt: Diese bietet selbst einen Druckservice an, vermittelt Gäste aber an uns, sobald deren Druckwünsche über schwarzes oder weißes PLA hinausgehen.
 
 #### c. Beschreibung/Durchführung
-Die bisherigen Drucker werden durch den Bambu Lab H2D und den Prusa CORE One L+ INDX (8-Tool) ersetzt. Der H2D eignet sich mit seinem AMS besonders für Modelle, die auslösbare Stützstruktur benötigen. Der Prusa CORE One ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und Farbübergänge lassen sich mehr als acht Farben in einem Modell wahrnehmen. Beide Geräte sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – etwa für robuste, funktionale Bauteile, wie sie beim geplanten Bau von Ant-Weight-Battle-Bots benötigt werden.
+Die bisherigen Drucker werden durch den Bambu Lab H2D und den Bambu Lab H3C (Werkzeugwechsler mit neun Druckköpfen) ersetzt. Der H2D eignet sich mit seinem AMS besonders für Modelle, die auslösbare Stützstruktur benötigen. Der H3C ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und Farbübergänge lassen sich deutlich mehr Farben in einem Modell wahrnehmen, als Druckköpfe vorhanden sind. Beide Geräte sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – etwa für robuste, funktionale Bauteile, wie sie beim geplanten Bau von Ant-Weight-Battle-Bots benötigt werden.
 
 #### d. Das Projekt ist erfolgreich, wenn
 ... die neuen Drucker in Betrieb genommen wurden und von Mitgliedern, im Repair Café und im Kreativraum regelmäßig für Modelle mit Stützstruktur, Mehrfarb- oder Engineering-Anforderungen genutzt werden.
 
 ### 12. Gesamtkosten des Projektes
-5.533,11 €
+4.928,70 €
 
 ### 13. Erwartete Förderung durch die Bürgerstiftung
 4.242,42 €
 
 ### 14. Durch wen und wie wird das Projekt finanziell unterstützt?
-Indirekt durch Rabatte vom Händler IGO3D GmbH (3%) und dem Hersteller Prusa Research a.s (5%)
+Indirekt durch einen Rabatt vom Händler IGO3D GmbH (3%)
 
 ### 15. Zeitplan für das Projekt
 - Beschaffung der Drucker schnellstmöglich nach Erhalt der Fördermittel
@@ -104,13 +104,10 @@ Gütersloh
 |   4   | Bambu Lab      | Cool Plate              |    67,98 € |       3% |   2,04 € |    65,94 € | IGO3D          | https://eu.store.bambulab.com/de/products/bambu-cool-plate-supertack?p=W3sicHJvcGVydHlLZXkiOiJLb21wYXRpYmlsaXTDpHQiLCJwcm9wZXJ0eVZhbHVlIjoiSDJEIn0seyJwcm9wZXJ0eUtleSI6Ik9wdGlvbiIsInByb3BlcnR5VmFsdWUiOiIifV0%3D |
 |   5   | Bambu Lab      | Engineering Plate       |    64,78 € |       3% |   1,94 € |    62,84 € | IGO3D          | https://eu.store.bambulab.com/de/products/bambu-engineering-plate?p=W3sicHJvcGVydHlLZXkiOiJEcnVja2VybW9kZWxsIiwicHJvcGVydHlWYWx1ZSI6IkgyRCJ9LHsicHJvcGVydHlLZXkiOiJPcHRpb24iLCJwcm9wZXJ0eVZhbHVlIjoiIn1d          |
 |   6   | Bambu Lab      | Textured PEI Plate      |    59,99 € |       3% |   1,80 € |    58,19 € | IGO3D          | https://eu.store.bambulab.com/de/products/bambu-textured-pei-plate?id=54209472594268                                                                                                                              |
-|   7   | Prusa Research | CORE One L+ INDX 8-Tool | 3.027,99 € |       5% | 151,40 € | 2.876,59 € | Prusa          | https://www.prusa3d.com/product/prusa-core-one-l-indx-8-tool-advanced-filtration-bundle-5/                                                                                                                        |
-|   8   | Prusa Research | 8x USS Drybox           |   263,92 € |       5% |  13,20 € |   250,72 € | Prusa          | https://www.prusa3d.com/product/prusa-uss-drybox/                                                                                                                                                                 |
-|   9   | Prusa Research | DPD                     |    10,50 € |          |          |    10,50 € | Prusa          |                                                                                                                                                                                                                   |
-|  10   | Prusa Research | FedEx CORE L INDX       |    49,99 € |          |          |    49,99 € | Prusa          |                                                                                                                                                                                                                   |
-|  11   | NIX            | Mini2                   |    89,00 € |          |          |    89,00 € | DTF-DRUCKEN.DE | https://www.dtf-drucken.de/nix-mini2-farbsensor.html                                                                                                                                                              |
-|  12   | Datacolor      | Spyder X Pro            |   159,99 € |          |          |   159,99 € | Amazon         | https://www.amazon.de/dp/B07M6KPJ9K                                                                                                                                                                               |
-|       |                | **Summe**               | 5.782,10 € |          | 230,02 € | 5.552,08 € |                |                                                                                                                                                                                                                   |
+|   7   | Bambu Lab      | H3C Combo               | 2.499,00 € |       3% |  74,97 € | 2.424,03 € | IGO3D          | https://eu.store.bambulab.com/de/products/h3c?id=792545753296838680                                                                                                                                               |
+|   8   | NIX            | Mini2                   |    89,00 € |          |          |    89,00 € | DTF-DRUCKEN.DE | https://www.dtf-drucken.de/nix-mini2-farbsensor.html                                                                                                                                                              |
+|   9   | Datacolor      | Spyder X Pro            |   159,99 € |          |          |   159,99 € | Amazon         | https://www.amazon.de/dp/B07M6KPJ9K                                                                                                                                                                               |
+|       |                | **Summe**               | 4.928,70 € |          | 140,39 € | 4.788,31 € |                |                                                                                                                                                                                                                   |
 
 ## Projektbeschreibung
 
@@ -120,9 +117,9 @@ Unsere Ausstattung deckt ein breites Spektrum ab: Elektronik, 3D-Druck, Textil, 
 
 Unser Makerspace wird ehrenamtlich von engagierten Bürger:innen betrieben und weiterentwickelt. Wir sind ein Dritter Ort, offen und unentgeltlich für alle, und daher neben Mitgliedsbeiträgen und Spenden von Gästen auf Sachspenden und Förderungen angewiesen, um unser Angebot halten und erweitern zu können.
 
-Als Makerspace haben wir den Anspruch an uns selbst, der Allgemeinheit Maschinen und Werkzeuge zur Verfügung zu stellen, die sich Privatpersonen kaum leisten können. 3D-Drucker sind zwar längst in der breiten Masse angekommen, doch diese Einsteigermodelle stoßen schnell an ihre Grenzen bei Mehrfarbdruck, komplexen Stützstrukturen oder technischen Materialien. Unsere aktuellen Geräte im 3D-Druck-Bereich entsprechen zudem nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch zwei neue Systeme ersetzt werden: den Bambu Lab H2D und den Prusa CORE One L+ INDX mit 8-Tool-Wechselsystem.
+Als Makerspace haben wir den Anspruch an uns selbst, der Allgemeinheit Maschinen und Werkzeuge zur Verfügung zu stellen, die sich Privatpersonen kaum leisten können. 3D-Drucker sind zwar längst in der breiten Masse angekommen, doch diese Einsteigermodelle stoßen schnell an ihre Grenzen bei Mehrfarbdruck, komplexen Stützstrukturen oder technischen Materialien. Unsere aktuellen Geräte im 3D-Druck-Bereich entsprechen zudem nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch zwei neue Systeme ersetzt werden: den Bambu Lab H2D und den Bambu Lab H3C mit Werkzeugwechselsystem für neun Druckköpfe.
 
-Der H2D eignet sich mit seinem AMS (Automatic Material System) besonders für Modelle, die auslösbare Stützstruktur benötigen, und erweitert so die Möglichkeiten für komplexe Geometrien. Der Prusa CORE One ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und fließende Farbübergänge lassen sich mehr als acht Farben in einem Modell wahrnehmen – ein deutlicher Kreativitätsgewinn gegenüber der bisherigen Ausstattung. Beide Drucker sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – eine Voraussetzung für unser geplantes Projekt, gemeinsam Ant-Weight-Battle-Bots zu bauen, deren Bauteile robust und funktional zugleich sein müssen.
+Der H2D eignet sich mit seinem AMS (Automatic Material System) besonders für Modelle, die auslösbare Stützstruktur benötigen, und erweitert so die Möglichkeiten für komplexe Geometrien. Der H3C ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und fließende Farbübergänge lassen sich deutlich mehr Farben in einem Modell wahrnehmen, als Druckköpfe vorhanden sind – ein deutlicher Kreativitätsgewinn gegenüber der bisherigen Ausstattung. Beide Drucker sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – eine Voraussetzung für unser geplantes Projekt, gemeinsam Ant-Weight-Battle-Bots zu bauen, deren Bauteile robust und funktional zugleich sein müssen.
 
 Die Drucker stehen wie die gesamte übrige Ausstattung allen Mitgliedern und Gästen zur freien Nutzung zur Verfügung. Voraussichtlich am stärksten genutzt werden sie von unseren Mitgliedern, im monatlichen Repair Café, im Kreativraum der Walter Blüchert Stiftung sowie beim Bau von Ant-Weight-Battle-Bots. Auch die Stadtbibliothek Gütersloh profitiert indirekt: Sie bietet selbst einen Druckservice an, vermittelt Gäste aber an uns, sobald deren Druckwünsche über schwarzes oder weißes PLA hinausgehen.
 

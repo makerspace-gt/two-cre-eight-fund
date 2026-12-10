@@ -66,7 +66,7 @@ Die bisherigen Drucker werden durch den Bambu Lab H2D und den Bambu Lab H3C (Wer
 ... die neuen Drucker in Betrieb genommen wurden und von Mitgliedern, im Repair Café und im Kreativraum regelmäßig für Modelle mit Stützstruktur, Mehrfarb- oder Engineering-Anforderungen genutzt werden.
 
 ### 12. Gesamtkosten des Projektes
-4.928,70 €
+5.446,61 €
 
 ### 13. Erwartete Förderung durch die Bürgerstiftung
 4.242,42 €
@@ -105,9 +105,11 @@ Gütersloh
 |   5   | Bambu Lab      | Engineering Plate       |    64,78 € |       3% |   1,94 € |    62,84 € | IGO3D          | https://eu.store.bambulab.com/de/products/bambu-engineering-plate?p=W3sicHJvcGVydHlLZXkiOiJEcnVja2VybW9kZWxsIiwicHJvcGVydHlWYWx1ZSI6IkgyRCJ9LHsicHJvcGVydHlLZXkiOiJPcHRpb24iLCJwcm9wZXJ0eVZhbHVlIjoiIn1d          |
 |   6   | Bambu Lab      | Textured PEI Plate      |    59,99 € |       3% |   1,80 € |    58,19 € | IGO3D          | https://eu.store.bambulab.com/de/products/bambu-textured-pei-plate?id=54209472594268                                                                                                                              |
 |   7   | Bambu Lab      | H3C Combo               | 2.499,00 € |       3% |  74,97 € | 2.424,03 € | IGO3D          | https://eu.store.bambulab.com/de/products/h3c?id=792545753296838680                                                                                                                                               |
-|   8   | NIX            | Mini2                   |    89,00 € |          |          |    89,00 € | DTF-DRUCKEN.DE | https://www.dtf-drucken.de/nix-mini2-farbsensor.html                                                                                                                                                              |
-|   9   | Datacolor      | Spyder X Pro            |   159,99 € |          |          |   159,99 € | Amazon         | https://www.amazon.de/dp/B07M6KPJ9K                                                                                                                                                                               |
-|       |                | **Summe**               | 4.928,70 € |          | 140,39 € | 4.788,31 € |                |                                                                                                                                                                                                                   |
+|   8   | Bambu Lab      | Crafting & Printing Kit |   265,98 € |       3% |   7,98 € |   258,00 € | IGO3D          | https://eu.store.bambulab.com/de/products/crafting-printing-complete-kit?id=793716163904311309                                                                                                                    |
+|   9   | Bambu Lab      | Multi-Size Hotends H3C  |   251,93 € |       3% |   7,56 € |   244,37 € | IGO3D          | https://eu.store.bambulab.com/de/products/multi-size-hotends-kit-h3c-p3c?id=801676362527055878                                                                                                                    |
+|   10  | NIX            | Mini2                   |    89,00 € |          |          |    89,00 € | DTF-DRUCKEN.DE | https://www.dtf-drucken.de/nix-mini2-farbsensor.html                                                                                                                                                              |
+|   11  | Datacolor      | Spyder X Pro            |   159,99 € |          |          |   159,99 € | Amazon         | https://www.amazon.de/dp/B07M6KPJ9K                                                                                                                                                                               |
+|       |                | **Summe**               | 5.446,61 € |          | 155,93 € | 5.290,68 € |                |                                                                                                                                                                                                                   |
 
 ## Projektbeschreibung
 

@@ -1,3 +1,7 @@
+# two-cre-eight
+
+Mit diesem Projekt wollen wir Fördermittel für zwei 3D-Drucker inkl. Zubehör beantragen. Der Name wird „to create“ ausgesprochen und spielt mit den Zahlen 2 und 8, die für den Bambu Lab H2D und den Prusa Core One+ mit 8 Tool INDX stehen.
+
 ## Förderformular
 
 ### 1. Name der Organisation/Person
@@ -50,12 +54,16 @@ two-cre-eight
 ### 11. Bitte machen Sie nähere Angaben zum Projekt
 
 #### a. Ziel
+Die bisherigen 3D-Drucker im Makerspace entsprechen nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch den Bambu Lab H2D und den Prusa CORE One L+ INDX ersetzt werden, um zuverlässigen Mehrfarb- und Multimaterialdruck sowie die Verarbeitung technischer Materialien zu ermöglichen.
 
 #### b. Zielgruppe
+Die Drucker stehen wie die gesamte übrige Ausstattung allen Mitgliedern und Gästen zur freien Nutzung zur Verfügung. Voraussichtlich am stärksten genutzt werden sie von unseren Mitgliedern, im monatlichen Repair Café, im Kreativraum der Walter Blüchert Stiftung sowie beim geplanten Bau von Ant-Weight-Battle-Bots. Auch Gäste der Stadtbibliothek Gütersloh profitieren indirekt: Diese bietet selbst einen Druckservice an, vermittelt Gäste aber an uns, sobald deren Druckwünsche über schwarzes oder weißes PLA hinausgehen.
 
 #### c. Beschreibung/Durchführung
+Die bisherigen Drucker werden durch den Bambu Lab H2D und den Prusa CORE One L+ INDX (8-Tool) ersetzt. Der H2D eignet sich mit seinem AMS besonders für Modelle, die auslösbare Stützstruktur benötigen. Der Prusa CORE One ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und Farbübergänge lassen sich mehr als acht Farben in einem Modell wahrnehmen. Beide Geräte sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – etwa für robuste, funktionale Bauteile, wie sie beim geplanten Bau von Ant-Weight-Battle-Bots benötigt werden.
 
 #### d. Das Projekt ist erfolgreich, wenn
+... die neuen Drucker in Betrieb genommen wurden und von Mitgliedern, im Repair Café und im Kreativraum regelmäßig für Modelle mit Stützstruktur, Mehrfarb- oder Engineering-Anforderungen genutzt werden.
 
 ### 12. Gesamtkosten des Projektes
 5.533,11 €
@@ -67,6 +75,10 @@ two-cre-eight
 Indirekt durch Rabatte vom Händler IGO3D GmbH (3%) und dem Hersteller Prusa Research a.s (5%)
 
 ### 15. Zeitplan für das Projekt
+- Beschaffung der Drucker schnellstmöglich nach Erhalt der Fördermittel
+- Einrichtung und Probedrucke
+- Pressemitteilung und Workshop in der Stadtbibliothek Gütersloh
+- laufender Betrieb, u. a. Workshop zum Adventsbasteln bunter Weihnachtsdeko
 
 ### 16. Bemerkungen
 
@@ -99,3 +111,73 @@ Gütersloh
 |       |                | **Summe**               | 5.533,11 € |          | 230,02 € | 5.303,09 € |       |                                                                                                                                                                                                                   |
 
 ## Projektbeschreibung
+
+Der Makerspace Gütersloh e.V. ist eine offene Werkstatt, in der Maschinen und Werkzeuge gemeinschaftlich erforscht und genutzt werden. Unter dem Motto „Mach doch, was du willst!“ animieren wir Mitglieder, Gäste und interessierte Personen dazu, sich kreativ auszuleben und neue Dinge zu erschaffen. Seit 2018 sind wir als gemeinnütziger Verein aktiv und im Kulturzentrum DIE Weberei in Gütersloh beheimatet.
+
+Unsere Ausstattung deckt ein breites Spektrum ab: Elektronik, 3D-Druck, Textil, Holz, Laser, IT und Medienproduktion. Für viele Bürger:innen sind unsere monatlichen Repair Cafés in der Stadtbibliothek Gütersloh der erste Kontakt mit dem Makerspace. Mitgliedern und Gästen bieten wir offene Werkstattzeiten, Workshops und Austauschformate. Speziell für Kinder und Jugendliche sind wir vielfältig aktiv, u. a. beim Maustag, im Rahmen der MINT-Wochen der Stadtbibliothek und als Kreativraum der Walter Blüchert Stiftung.
+
+Unser Makerspace wird ehrenamtlich von engagierten Bürger:innen betrieben und weiterentwickelt. Wir sind ein Dritter Ort, offen und unentgeltlich für alle, und daher neben Mitgliedsbeiträgen und Spenden von Gästen auf Sachspenden und Förderungen angewiesen, um unser Angebot halten und erweitern zu können.
+
+Als Makerspace haben wir den Anspruch an uns selbst, der Allgemeinheit Maschinen und Werkzeuge zur Verfügung zu stellen, die sich Privatpersonen kaum leisten können. 3D-Drucker sind zwar längst in der breiten Masse angekommen, doch diese Einsteigermodelle stoßen schnell an ihre Grenzen bei Mehrfarbdruck, komplexen Stützstrukturen oder technischen Materialien. Unsere aktuellen Geräte im 3D-Druck-Bereich entsprechen zudem nicht mehr dem Stand der Technik. Mit der Förderung sollen sie durch zwei neue Systeme ersetzt werden: den Bambu Lab H2D und den Prusa CORE One L+ INDX mit 8-Tool-Wechselsystem.
+
+Der H2D eignet sich mit seinem AMS (Automatic Material System) besonders für Modelle, die auslösbare Stützstruktur benötigen, und erweitert so die Möglichkeiten für komplexe Geometrien. Der Prusa CORE One ermöglicht echten Mehrfarbdruck: Durch CMYK-Farbmischung und fließende Farbübergänge lassen sich mehr als acht Farben in einem Modell wahrnehmen – ein deutlicher Kreativitätsgewinn gegenüber der bisherigen Ausstattung. Beide Drucker sind eingehaust, wodurch sich auch technische (Engineering-)Materialien zuverlässig verarbeiten lassen – eine Voraussetzung für unser geplantes Projekt, gemeinsam Ant-Weight-Battle-Bots zu bauen, deren Bauteile robust und funktional zugleich sein müssen.
+
+Die Drucker stehen wie die gesamte übrige Ausstattung allen Mitgliedern und Gästen zur freien Nutzung zur Verfügung. Voraussichtlich am stärksten genutzt werden sie von unseren Mitgliedern, im monatlichen Repair Café, im Kreativraum der Walter Blüchert Stiftung sowie beim Bau von Ant-Weight-Battle-Bots. Auch die Stadtbibliothek Gütersloh profitiert indirekt: Sie bietet selbst einen Druckservice an, vermittelt Gäste aber an uns, sobald deren Druckwünsche über schwarzes oder weißes PLA hinausgehen.
+
+Über die Anschaffung und den Einsatz der neuen Drucker berichten wir breit: Nach Einrichtung und Probedrucken planen wir eine Pressemitteilung sowie einen Workshop in der Stadtbibliothek Gütersloh zur Vorstellung der neuen Möglichkeiten. Im laufenden Betrieb greifen wir das Thema z. B. mit einem Workshop zum Adventsbasteln bunter Weihnachtsdeko auf. Tue Gutes und rede darüber – wir berichten in unseren Kanälen sowie gegenüber unseren Kooperationspartnern über das Projekt und die Förderung durch die Bürgerstiftung.
+
+Der laufende Betrieb finanziert sich über den Verein: Kleine Mengen Filament für die freie Nutzung übernimmt der Makerspace aus Mitgliedsbeiträgen und Spenden. Bei größeren Projekten bringen Nutzer:innen ihr Filament selbst mit, sodass der laufende Materialbedarf nicht dauerhaft aus der Fördersumme finanziert werden muss.
+
+Das Projekt hat Modell- und Vorbildcharakter für andere offene Werkstätten und ist auf vergleichbare Vereine verallgemeinerungsfähig. Es wird lokal in Gütersloh betrieben und ganz überwiegend ehrenamtlich durchgeführt. Über den Kreativraum der Walter Blüchert Stiftung erreichen wir gezielt Kinder und Jugendliche, die zu Hause weniger Unterstützung erhalten, und geben ihnen wie allen anderen Nutzer:innen im Repair Café Hilfe zur Selbsthilfe: Statt fertiger Lösungen entstehen eigene Reparaturen und Ideen.
+
+## Notizen
+
+Ein Projekt kann z. B. gefördert werden, wenn es ...
+
+- Modell- und Vorbild-Charakter hat,
+- verallgemeinerungsfähig ist,
+- zur gesellschaftlichen Entwicklung in Gütersloh beiträgt,
+- lokal betrieben und geführt wird,
+- Minderheiten und benachteiligte Gruppen einbezieht,
+- ganz oder überwiegend mit ehrenamtlichen Mitarbeitern arbeitet,
+- Hilfe zur Selbsthilfe gibt.
+
+---
+
+Im Allgemeinen haben bei der Bürgerstiftung Projekte Priorität, die
+
+- Modell- und Vorbildcharakter haben, verallgemeinerungsfähig sind und zur gesellschaftlichen Entwicklung beitragen;
+- lokal betrieben und geführt werden;
+- Minderheiten und benachteiligte Gruppen einbeziehen;
+- ganz oder überwiegend mit freiwilligen/ehrenamtlichen Mitarbeitern arbeiten oder Betroffene aktiv beteiligen;
+- Hilfe zur Selbsthilfe geben oder fördern.
+
+---
+
+#### C. Schriftlicher Bericht über das Projekt
+
+Der Bericht sollte mindestens folgende Angaben enthalten:
+
+1. Der Zweck, für den Sie um Förderung bitten.
+2. Ziele des Projekts
+3. Der Zeitplan für Ihr Projekt.
+4. Wer wird von dem Projekt profitieren.
+5. Warum das Projekt wichtig ist.
+6. Wie Sie den Erfolg des Projektes überprüfen und bewerten.
+7. Wie Sie das Projekt und die Unterstützung durch die Bürgerstiftung nach Außen darstellen (Pressearbeit).
+8. Das Budget Ihres Projektes (ggf. Aufteilung pro Jahr und Gesamtsumme).
+9. Wie sich Ihr Projekt finanzieren wird, wenn die Förderung ausläuft.
+
+---
+
+2. Zweck der Stiftung ist die Förderung
+
+   - der Bildung, Erziehung und des Sports,
+   - der Kunst, Kultur und des Denkmalschutzes,
+   - des Wohlfahrts- und öffentlichen Gesundheitswesens,
+   - der Jugend- und Altenhilfe,
+   - des Umwelt- und Landschaftsschutzes,
+   - internationaler Gesinnung, der Toleranz auf allen Gebieten der Kultur und des Völkerverständigungsgedankens,
+   - der Wissenschaft und Forschung,
+   - von mildtätigen Zwecken,
+   - des bürgerschaftlichen Engagements zugunsten gemeinnütziger und mildtätiger Zwecke,
